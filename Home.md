@@ -5,4 +5,4 @@ So I create my account juts for fun to can communicate with more people and bein
 I created my account for a mystery game! If you looks closely to my Name you can see it too XD. It was my first hint to solve my mystery, my mystery had five Stages and it became harder at every stage. But I set a prize for it too that was my one month's allowance and was a big money for me that time but after 3 years Nobody solve my mystery yet soooo Its value has really dropped. 
 
 One of the reasons no one solved it might have been the other conditions I set myself 😅 
-cause I said if someone can solve it I delete the account but I had a plan for my next Mysteries!!! so nobody Solve it and I became this نون That you reading its Wiki... ((Sorry for English Grammar Sh*ts if you see 😬))  
+cause I said if someone can solve it I delete the account but I had a plan for my next Mysteries!!! so nobody Solve it and I became this نون That you reading its Wiki... ((Sorry if my English Grammar is kinda Sh*t 😬))  
